@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+   <style>
+    .navbar-collapse .navbar-nav .nav-link {margin-right: 50px};
+     /* .btn btn-primary {background-color: #00B3B5; border: none;}; */
+   </style>
+</head>
+<body>
+    
+    <!-- Nav BAR SECTION -->
+     <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#" style="font-weight: bolder;"><em style="color:#00B3B5 ;">PANTALOONS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Women</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Men</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Kids
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Casual</a></li>
+            <li><a class="dropdown-item" href="#">Festive</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">New in</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">HOME & LIVING</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!-- carousel section -->
+ <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVbyZuYhzbYe0YtrIe1bLFde_hlIDniCci6Q&s" height="600vh" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/028/714/263/small/fashion-week-model-isolated-on-pastel-background-with-a-place-for-text-photo.jpg" height="600vh" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://img.freepik.com/free-photo/girl-red-wall-with-headphones_1157-34359.jpg?semt=ais_incoming&w=740&q=80" height="600vh" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!-- Grid section -->
+ <div class="container text-center">
+  <div class="row row-cols-4">
+    <div class="col"><div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8SJ6ldbMp0FueFGON8lW-vSKgvstqYV6B4g&s" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Anarkali frok dress</h5>
+    <p class="card-text">a versatile garment for women and girls, generally featuring a bodice and an attached skirt.</p>
+    <!-- <a href="#" class="btn btn-primary" data-bs-target="modal-dialog modal-sm">Add to cart</a> -->
+     <!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" style="background-color: #00B3B5;" data-bs-toggle="modal" data-bs-target="#exampleModal">
+    Add to cart
+</button>
+
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">YOUR CART</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Pantaloons Collections
+share
+Beige Ohio Graphic T-Shirt & Shorts Co-Ord Set
+₹ 999
+Style this set with sneakers for a laid-back weekend look.
+SELECT SIZE
+8-9Y
+9-10Y
+11-12Y
+13-14Y
+15-16Y
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary" style="background-color: #00B3B5; border: none;">Add to Bag</button>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+  
+</div>
+</div>
+    <div class="col"><div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl7w0lkttkMKNv6CaSSnxnMyzJ1X1OYBCLwQ&s" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Indian Traditonal Dress</h5>
+    <p class="card-text">The vibrant chaniya choli, adorned with shimmering mirror work and intricate embroidery.</p>
+    <a href="#" class="btn btn-primary" style="background-color: #00B3B5; border: none;">Add to cart</a>
+  </div>
+</div></div>
+    <div class="col"><div class="card" style="width: 18rem;">
+  <img src="https://img.theloom.in/blog/wp-content/uploads/2022/08/spp39019-e1659620855795.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Cotton Culture</h5>
+    <p class="card-text">a popular South Asian outfit consisting of a tunic (kameez/kurta), a long, tapered trouser (churidar).</p>
+    <a href="#" class="btn btn-primary" style="background-color: #00B3B5; border: none;">Add to cart</a>
+  </div>
+</div>
+</div>
+    <div class="col"><div class="card" style="width: 18rem;">
+  <img src="https://cdn.shopify.com/s/files/1/0572/5555/9212/products/TKS111_1.jpg?v=1753699901" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Kids Traditional Dress</h5>
+    <p class="card-text">It typically features a three-piece set: a tunic, a tapered bottom, and a dupatta (scarf).</p>
+    <a href="#" class="btn btn-primary" style="background-color: #00B3B5; border: none;">Add to cart</a>
+  </div>
+</div>
+    </div>
+  </div>
+</div>
+<div class="container text-center">
+  <div class="row row-cols-4">
+    <div class="col"><div class="card" style="width: 18rem;">
+  <img src="https://assets0.mirraw.com/images/13601595/image_original_long_webp.webp?1763546026" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Indo western dhoti</h5>
+    <p class="card-text">An Indo-Western dhoti is a contemporary fusion garment that blends the traditional Indian draped dhoti with modern Western tailoring, creating a stylish, ready-to-wear.</p>
+    <a href="#" class="btn btn-primary" style="background-color: #00B3B5; border: none;">Add to cart</a>
+  </div>
+</div></div>
+    <div class="col"><div class="card" style="width: 18rem;">
+  <img src="https://images.unsplash.com/photo-1681551210432-228395e59420?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZmFzaGlvbiUyMGJveXxlbnwwfHwwfHx8MA%3D%3D" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Boys Casuals</h5>
+    <p class="card-text">Boys' casual wear emphasizes comfort, durability, and relaxed style, featuring versatile staples like t-shirts, hoodies, jeans, and shorts.</p>
+    <a href="#" class="btn btn-primary" style="background-color: #00B3B5; border: none;">Add to cart</a>
+  </div>
+</div></div>
+    <div class="col"><div class="card" style="width: 18rem;">
+  <img src="https://img.freepik.com/free-photo/front-view-cute-child-boy-white-t-shirt-yellow-jeans-holding-green-skateboard-blue-floor_179666-1008.jpg?semt=ais_incoming&w=740&q=80" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Kids Casuals</h5>
+    <p class="card-text">Kids casual wear focuses on comfort, durability, and style, utilizing soft, breathable materials like cotton for daily play, school, or outings.</p>
+    <a href="#" class="btn btn-primary" style="background-color: #00B3B5; border: none;">Add to cart</a>
+  </div>
+</div></div>
+    <div class="col"><div class="card" style="width: 18rem;">
+  <img src="https://img.freepik.com/free-photo/elegant-young-handsome-man_1301-5870.jpg?semt=ais_incoming&w=740&q=80" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Mens Casuals</h5>
+    <p class="card-text">encompasses apparel and accessories designed for men, ranging from structured formal suits and professional business attire to comfortable casual clothing.</p>
+    <a href="#" class="btn btn-primary" style="background-color: #00B3B5; border: none;">Add to cart</a>
+  </div>
+</div></div>
+  </div>
+</div>
+
+
+</body>
+</html>
